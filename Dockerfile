@@ -11,8 +11,8 @@
 
 # ── Stage 1: build dependencies ───────────────────────────────────────────────
 # Security baseline (ifx-docs 14.1, step 4): base image pinned to an exact tag
-# (same Python 3.11 and Debian trixie that python:3.11-slim resolves to today).
-FROM python:3.11.18-slim-trixie AS builder
+# Python 3.12 since ifx-docs 14.1 section 5.5 (Pillow 13 for its advisories).
+FROM python:3.12.16-slim-trixie AS builder
 
 # System packages required by OpenCV
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -30,12 +30,15 @@ RUN python -m venv $VIRTUAL_ENV
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
 
 COPY requirements.txt /tmp/requirements.txt
+# pip is only needed to build the venv; it is removed before the venv is copied
+# into the runtime image (its bundled SBOM lists an old vendored setuptools).
 RUN pip install --upgrade pip && \
-    pip install --no-cache-dir -r /tmp/requirements.txt
+    pip install --no-cache-dir -r /tmp/requirements.txt && \
+    python -m pip uninstall -y pip
 
 
 # ── Stage 2: runtime image ────────────────────────────────────────────────────
-FROM python:3.11.18-slim-trixie AS runtime
+FROM python:3.12.16-slim-trixie AS runtime
 
 LABEL org.opencontainers.image.title="FusionCameraDataService"
 LABEL org.opencontainers.image.description="USB camera HTTPS streaming service for digital-twin gateways"
