@@ -49,7 +49,10 @@ LABEL org.opencontainers.image.source="https://github.com/your-org/fusioncamerad
 #   - libglib2.0-0   → required by OpenCV
 #   - libgl1         → required by OpenCV
 #   - fonts-dejavu   → required by Pillow for "NO SIGNAL" frame text
-RUN apt-get update && apt-get install -y --no-install-recommends \
+#   apt-get upgrade → Debian security fixes newer than the base image
+# pip is removed: nothing installs packages at runtime.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends \
+    && apt-get install -y --no-install-recommends \
         v4l-utils \
         libglib2.0-0 \
         libsm6 \
@@ -57,7 +60,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libxrender1 \
         libgl1 \
         fonts-dejavu-core \
-    && rm -rf /var/lib/apt/lists/*
+    && rm -rf /var/lib/apt/lists/* \
+    && python -m pip uninstall -y pip
 
 # Copy virtualenv from builder
 ENV VIRTUAL_ENV=/opt/venv
