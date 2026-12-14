@@ -6,7 +6,7 @@ numpy==2.5.5
 Pillow==13.0.0
 
 # Push frames to NestJS socket.io endpoints
-python-socketio[client]==5.18.1
+python-socketio[client]==5.19.0
 
 # System information (health endpoint)
 psutil==5.9.8
