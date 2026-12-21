@@ -26,16 +26,16 @@ No third-party files are known in this repository.
 | [certifi](https://pypi.org/project/certifi/2026.11.20/) | 2026.11.20 | python | MPL-2.0 | [3a32ae6fd1](#text-3a32ae6fd1) |
 | [charset-normalizer](https://pypi.org/project/charset-normalizer/3.5.3/) | 3.5.3 | python | MIT | [0b17e64b3d](#text-0b17e64b3d) |
 | [h11](https://pypi.org/project/h11/0.16.0/) | 0.16.0 | python | MIT | [48986b884c](#text-48986b884c) |
-| [idna](https://pypi.org/project/idna/3.20/) | 3.20 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
+| [idna](https://pypi.org/project/idna/3.22/) | 3.22 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
 | [numpy](https://pypi.org/project/numpy/2.5.5/) | 2.5.5 | python | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 | [1c25ec706b](#text-1c25ec706b) [3da00b73ff](#text-3da00b73ff) [be60a8f5c0](#text-be60a8f5c0) [a221b4e880](#text-a221b4e880) [509b197dd1](#text-509b197dd1) [93932bc60d](#text-93932bc60d) [40f76b14cc](#text-40f76b14cc) [70187aea75](#text-70187aea75) [daf1efe440](#text-daf1efe440) [b230062124](#text-b230062124) [0837e29456](#text-0837e29456) [90f5138210](#text-90f5138210) [440f36f86e](#text-440f36f86e) [f7d5577e30](#text-f7d5577e30) [f94dd7ca63](#text-f94dd7ca63) [edf903a290](#text-edf903a290) [0123769b17](#text-0123769b17) |
 | [opencv-python-headless](https://pypi.org/project/opencv-python-headless/4.14.0.94/) | 4.14.0.94 | python | Apache 2.0 | [cf22d89fb3](#text-cf22d89fb3) [4260e4577f](#text-4260e4577f) |
 | [pillow](https://pypi.org/project/pillow/13.0.0/) | 13.0.0 | python | MIT-CMU | [46b9bfbb0c](#text-46b9bfbb0c) |
 | [psutil](https://pypi.org/project/psutil/5.9.8/) | 5.9.8 | python | BSD-3-Clause | [93425ad297](#text-93425ad297) |
-| [python-engineio](https://pypi.org/project/python-engineio/4.15.1/) | 4.15.1 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
+| [python-engineio](https://pypi.org/project/python-engineio/4.15.3/) | 4.15.3 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [python-socketio](https://pypi.org/project/python-socketio/5.18.1/) | 5.18.1 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [requests](https://pypi.org/project/requests/2.34.2/) | 2.34.2 | python | Apache-2.0 | [09ae9bf188](#text-09ae9bf188) [4dded41b56](#text-4dded41b56) |
-| [simple-websocket](https://pypi.org/project/simple-websocket/1.1.0/) | 1.1.0 | python | MIT | [7a66552f76](#text-7a66552f76) |
-| [urllib3](https://pypi.org/project/urllib3/2.8.0/) | 2.8.0 | python | MIT | [34c85b6486](#text-34c85b6486) |
+| [simple-websocket](https://pypi.org/project/simple-websocket/1.2.1/) | 1.2.1 | python | MIT | [7a66552f76](#text-7a66552f76) |
+| [urllib3](https://pypi.org/project/urllib3/2.8.1/) | 2.8.1 | python | MIT | [34c85b6486](#text-34c85b6486) |
 | [websocket-client](https://pypi.org/project/websocket-client/1.9.2/) | 1.9.2 | python | Apache-2.0 | [54eda2eb5d](#text-54eda2eb5d) |
 | [wsproto](https://pypi.org/project/wsproto/1.3.2/) | 1.3.2 | python | MIT | [3559277be3](#text-3559277be3) |
 
@@ -510,7 +510,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Text 88b8a16841
 
-Of idna 3.20
+Of idna 3.22
 
 ~~~text
 BSD 3-Clause License
@@ -7705,7 +7705,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 6b85b85f3c
 
-Of python-engineio 4.15.1, python-socketio 5.18.1
+Of python-engineio 4.15.3, python-socketio 5.18.1
 
 ~~~text
 The MIT License (MIT)
@@ -7922,7 +7922,7 @@ Copyright 2019 Kenneth Reitz
 
 ### Text 7a66552f76
 
-Of simple-websocket 1.1.0
+Of simple-websocket 1.2.1
 
 ~~~text
 MIT License
@@ -7950,7 +7950,7 @@ SOFTWARE.
 
 ### Text 34c85b6486
 
-Of urllib3 2.8.0
+Of urllib3 2.8.1
 
 ~~~text
 MIT License
