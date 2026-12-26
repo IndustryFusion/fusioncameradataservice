@@ -31,10 +31,10 @@ No third-party files are known in this repository.
 | [opencv-python-headless](https://pypi.org/project/opencv-python-headless/4.14.0.94/) | 4.14.0.94 | python | Apache 2.0 | [cf22d89fb3](#text-cf22d89fb3) [4260e4577f](#text-4260e4577f) |
 | [pillow](https://pypi.org/project/pillow/13.0.0/) | 13.0.0 | python | MIT-CMU | [46b9bfbb0c](#text-46b9bfbb0c) |
 | [psutil](https://pypi.org/project/psutil/5.9.8/) | 5.9.8 | python | BSD-3-Clause | [93425ad297](#text-93425ad297) |
-| [python-engineio](https://pypi.org/project/python-engineio/4.15.3/) | 4.15.3 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
+| [python-engineio](https://pypi.org/project/python-engineio/4.16.0/) | 4.16.0 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [python-socketio](https://pypi.org/project/python-socketio/5.18.1/) | 5.18.1 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [requests](https://pypi.org/project/requests/2.34.2/) | 2.34.2 | python | Apache-2.0 | [09ae9bf188](#text-09ae9bf188) [4dded41b56](#text-4dded41b56) |
-| [simple-websocket](https://pypi.org/project/simple-websocket/1.2.1/) | 1.2.1 | python | MIT | [7a66552f76](#text-7a66552f76) |
+| [simple-websocket](https://pypi.org/project/simple-websocket/1.3.1/) | 1.3.1 | python | MIT | [7a66552f76](#text-7a66552f76) |
 | [urllib3](https://pypi.org/project/urllib3/2.8.1/) | 2.8.1 | python | MIT | [34c85b6486](#text-34c85b6486) |
 | [websocket-client](https://pypi.org/project/websocket-client/1.9.2/) | 1.9.2 | python | Apache-2.0 | [54eda2eb5d](#text-54eda2eb5d) |
 | [wsproto](https://pypi.org/project/wsproto/1.3.2/) | 1.3.2 | python | MIT | [3559277be3](#text-3559277be3) |
@@ -7705,7 +7705,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 6b85b85f3c
 
-Of python-engineio 4.15.3, python-socketio 5.18.1
+Of python-engineio 4.16.0, python-socketio 5.18.1
 
 ~~~text
 The MIT License (MIT)
@@ -7922,7 +7922,7 @@ Copyright 2019 Kenneth Reitz
 
 ### Text 7a66552f76
 
-Of simple-websocket 1.2.1
+Of simple-websocket 1.3.1
 
 ~~~text
 MIT License
