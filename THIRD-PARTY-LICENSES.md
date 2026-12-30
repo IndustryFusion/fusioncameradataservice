@@ -34,7 +34,7 @@ No third-party files are known in this repository.
 | [python-engineio](https://pypi.org/project/python-engineio/4.16.1/) | 4.16.1 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [python-socketio](https://pypi.org/project/python-socketio/5.18.1/) | 5.18.1 | python | MIT | [6b85b85f3c](#text-6b85b85f3c) |
 | [requests](https://pypi.org/project/requests/2.34.2/) | 2.34.2 | python | Apache-2.0 | [09ae9bf188](#text-09ae9bf188) [4dded41b56](#text-4dded41b56) |
-| [simple-websocket](https://pypi.org/project/simple-websocket/1.3.1/) | 1.3.1 | python | MIT | [7a66552f76](#text-7a66552f76) |
+| [simple-websocket](https://pypi.org/project/simple-websocket/1.3.2/) | 1.3.2 | python | MIT | [7a66552f76](#text-7a66552f76) |
 | [urllib3](https://pypi.org/project/urllib3/2.8.1/) | 2.8.1 | python | MIT | [34c85b6486](#text-34c85b6486) |
 | [websocket-client](https://pypi.org/project/websocket-client/1.9.2/) | 1.9.2 | python | Apache-2.0 | [54eda2eb5d](#text-54eda2eb5d) |
 | [wsproto](https://pypi.org/project/wsproto/1.3.2/) | 1.3.2 | python | MIT | [3559277be3](#text-3559277be3) |
@@ -7922,7 +7922,7 @@ Copyright 2019 Kenneth Reitz
 
 ### Text 7a66552f76
 
-Of simple-websocket 1.3.1
+Of simple-websocket 1.3.2
 
 ~~~text
 MIT License
